@@ -19,6 +19,7 @@ import couponRoutes from "./routes/couponRoutes.js";
 import addressRoutes from "./routes/addressRoutes.js";
 import rewardRoutes from "./routes/rewardRoutes.js";
 import cartRoutes from "./routes/cartRoutes.js";
+import fs from "fs";
 import { notFoundHandler, errorHandler } from "./middlewares/errorMiddleware.js";
 
 dotenv.config();
@@ -33,6 +34,12 @@ app.use(
 );
 app.use(express.json());
 app.use(morgan("dev"));
+
+// Ensure uploads directory exists
+if (!fs.existsSync("uploads")) {
+  fs.mkdirSync("uploads");
+}
+
 app.use("/uploads", express.static("uploads"));
 
 app.get("/api/health", (_req, res) => {

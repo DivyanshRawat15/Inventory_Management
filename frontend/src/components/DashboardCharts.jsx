@@ -25,7 +25,7 @@ ChartJS.register(
   Legend
 );
 
-const chartPalette = ["#0f172a", "#0284c7", "#14b8a6", "#f59e0b", "#ef4444", "#8b5cf6"];
+const chartPalette = ["#0f172a", "#8b5cf6", "#ec4899", "#f59e0b", "#14b8a6", "#ef4444"];
 
 const DashboardCharts = () => {
   const [salesData, setSalesData] = useState([]);
@@ -51,8 +51,8 @@ const DashboardCharts = () => {
       {
         label: "Sales Value",
         data: salesData.map((item) => Number(item.total)),
-        borderColor: "#0284c7",
-        backgroundColor: "rgba(2, 132, 199, 0.18)",
+        borderColor: "#8b5cf6",
+        backgroundColor: "rgba(139, 92, 246, 0.18)",
         borderWidth: 2,
         borderRadius: 12,
       },

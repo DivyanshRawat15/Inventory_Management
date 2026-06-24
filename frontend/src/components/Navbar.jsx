@@ -11,13 +11,13 @@ const Navbar = () => {
   };
 
   return (
-    <header className="sticky top-0 z-50 flex items-center justify-between rounded-3xl border border-white/70 bg-white/80 px-6 py-4 shadow-panel backdrop-blur">
+    <header className="sticky top-0 z-50 flex items-center justify-between border-b border-slate-200 bg-white/80 px-6 py-4 shadow-sm backdrop-blur">
       <div>
         <p className="text-sm font-semibold uppercase tracking-[0.24em] text-brand-700">
           Inventory Demand System
         </p>
         <h1 className="text-2xl font-extrabold text-slate-900">
-          {user?.role === "admin" ? "Admin Dashboard" : "User Dashboard"}
+          {user?.role === "admin" ? "Admin's Dashboard" : "User's Dashboard"}
         </h1>
       </div>
 
